@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+SQLAlchemy
+feedparser
+yfinance
+pandas
+
+google-genai
+python-dotenv
+pydantic
+pandas_ta
